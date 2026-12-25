@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "FR1-Flight-Recorder")(type "KiCad")(uri "${KIPRJMOD}/FR1-Flight-Recorder.kicad_sym")(options "")(descr "FR-1 Flight Recorder symbols"))
+)

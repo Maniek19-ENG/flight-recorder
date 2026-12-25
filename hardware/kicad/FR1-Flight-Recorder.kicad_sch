@@ -1,0 +1,226 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b47a1887-8690-413f-a5aa-730450780029")
+	(paper "A4")
+	(title_block
+		(title "FR-1 Flight Recorder - root")
+		(date "2026-12-25")
+		(rev "1.0")
+		(comment 1 "Flight recorder: STM32F072, 32 g IMU, barometer, 16 MB flash, CAN, RS-485, USB-C")
+		(comment 2 "Generated from the FR-1 Flight Recorder 1.0 netlist")
+	)
+	(lib_symbols)
+	(text "Nets connect by global label name across the sheets. GND uses power symbols."
+		(exclude_from_sim no)
+		(at 25.4 157.32 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "61c90eb1-8a2c-4b0c-8492-55c13e7db9f9")
+	)
+	(text "FR-1 Flight Recorder rev 1.0 - Flight recorder: STM32F072, 32 g IMU, barometer, 16 MB flash, CAN, RS-485, USB-C"
+		(exclude_from_sim no)
+		(at 25.4 152.24 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "8136c2c9-4f92-4a5e-b352-c8cd381826b9")
+	)
+	(sheet
+		(at 25.4 40.64)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "503bd90f-ab64-4fab-9dd1-a0d824fd2bc0")
+		(property "Sheetname" "1 Power"
+			(at 25.4 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "1_power.kicad_sch"
+			(at 25.4 71.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FR1-Flight-Recorder"
+				(path "/b47a1887-8690-413f-a5aa-730450780029"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 91.44)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "511b299e-255a-436a-928b-a77d45991be7")
+		(property "Sheetname" "4 CAN and RS-485"
+			(at 25.4 90.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "4_can_and_rs_485.kicad_sch"
+			(at 25.4 122.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FR1-Flight-Recorder"
+				(path "/b47a1887-8690-413f-a5aa-730450780029"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 40.64)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7a218c33-5474-4fa1-84b9-a92a96146d05")
+		(property "Sheetname" "3 Sensors and flash"
+			(at 203.2 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "3_sensors_and_flash.kicad_sch"
+			(at 203.2 71.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FR1-Flight-Recorder"
+				(path "/b47a1887-8690-413f-a5aa-730450780029"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 40.64)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "937f031c-ea11-43bc-9047-c574c24be8a4")
+		(property "Sheetname" "2 MCU and USB"
+			(at 114.3 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "2_mcu_and_usb.kicad_sch"
+			(at 114.3 71.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FR1-Flight-Recorder"
+				(path "/b47a1887-8690-413f-a5aa-730450780029"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

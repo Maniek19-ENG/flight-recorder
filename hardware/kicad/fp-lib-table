@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "FR1-Flight-Recorder")(type "KiCad")(uri "${KIPRJMOD}/FR1-Flight-Recorder.pretty")(options "")(descr "FR-1 Flight Recorder footprints"))
+)

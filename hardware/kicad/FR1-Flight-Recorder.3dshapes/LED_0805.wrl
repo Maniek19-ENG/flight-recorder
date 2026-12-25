@@ -1,0 +1,32 @@
+#VRML V2.0 utf8
+# boulder-hardware generated model (simple shapes, mm / 2.54)
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.950 0.950 0.920 specularColor 0.25 0.25 0.25 shininess 0.30 } }
+ geometry IndexedFaceSet { solid FALSE creaseAngle 0.6
+  coord Coordinate { point [ -0.2953 0.2461 0.0000 0.2953 0.2461 0.0000 0.2953 -0.2461 0.0000 -0.2953 -0.2461 0.0000 -0.2953 0.2461 0.1772 0.2953 0.2461 0.1772 0.2953 -0.2461 0.1772 -0.2953 -0.2461 0.1772 ] }
+  coordIndex [ 1 2 3 0 -1 7 6 5 4 -1 4 5 1 0 -1 5 6 2 1 -1 6 7 3 2 -1 7 4 0 3 -1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.860 0.930 0.860 specularColor 0.25 0.25 0.25 shininess 0.90 } }
+ geometry IndexedFaceSet { solid FALSE creaseAngle 0.6
+  coord Coordinate { point [ -0.2953 0.2461 0.1772 0.2953 0.2461 0.1772 0.2953 -0.2461 0.1772 -0.2953 -0.2461 0.1772 -0.2953 0.2461 0.3150 0.2953 0.2461 0.3150 0.2953 -0.2461 0.3150 -0.2953 -0.2461 0.3150 ] }
+  coordIndex [ 1 2 3 0 -1 7 6 5 4 -1 4 5 1 0 -1 5 6 2 1 -1 6 7 3 2 -1 7 4 0 3 -1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.800 0.800 0.820 specularColor 0.25 0.25 0.25 shininess 0.80 } }
+ geometry IndexedFaceSet { solid FALSE creaseAngle 0.6
+  coord Coordinate { point [ -0.3937 0.2461 0.0000 -0.2953 0.2461 0.0000 -0.2953 -0.2461 0.0000 -0.3937 -0.2461 0.0000 -0.3937 0.2461 0.3150 -0.2953 0.2461 0.3150 -0.2953 -0.2461 0.3150 -0.3937 -0.2461 0.3150 ] }
+  coordIndex [ 1 2 3 0 -1 7 6 5 4 -1 4 5 1 0 -1 5 6 2 1 -1 6 7 3 2 -1 7 4 0 3 -1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.800 0.800 0.820 specularColor 0.25 0.25 0.25 shininess 0.80 } }
+ geometry IndexedFaceSet { solid FALSE creaseAngle 0.6
+  coord Coordinate { point [ 0.2953 0.2461 0.0000 0.3937 0.2461 0.0000 0.3937 -0.2461 0.0000 0.2953 -0.2461 0.0000 0.2953 0.2461 0.3150 0.3937 0.2461 0.3150 0.3937 -0.2461 0.3150 0.2953 -0.2461 0.3150 ] }
+  coordIndex [ 1 2 3 0 -1 7 6 5 4 -1 4 5 1 0 -1 5 6 2 1 -1 6 7 3 2 -1 7 4 0 3 -1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.100 0.500 0.100 specularColor 0.25 0.25 0.25 shininess 0.30 } }
+ geometry IndexedFaceSet { solid FALSE creaseAngle 0.6
+  coord Coordinate { point [ -0.2953 0.2461 0.3150 -0.2165 0.2461 0.3150 -0.2165 -0.2461 0.3150 -0.2953 -0.2461 0.3150 -0.2953 0.2461 0.3189 -0.2165 0.2461 0.3189 -0.2165 -0.2461 0.3189 -0.2953 -0.2461 0.3189 ] }
+  coordIndex [ 1 2 3 0 -1 7 6 5 4 -1 4 5 1 0 -1 5 6 2 1 -1 6 7 3 2 -1 7 4 0 3 -1 ] }
+}

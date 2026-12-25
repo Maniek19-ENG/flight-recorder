@@ -1,0 +1,402 @@
+{
+ "J1": {
+  "val": "KF2EDGR-3.81-2P",
+  "pkg": "THT 3.81 mm pluggable header",
+  "mpn": "Cixi Kefa KF2EDGR-3.81-2P",
+  "lcsc": "C441182",
+  "dnp": false,
+  "opt": false,
+  "mt": "t",
+  "g": "Connector"
+ },
+ "J3": {
+  "val": "TC2030 pads",
+  "pkg": "Tag-Connect TC2030-NL",
+  "mpn": "",
+  "lcsc": "",
+  "dnp": false,
+  "opt": false,
+  "mt": "x",
+  "g": "Debug"
+ },
+ "U1": {
+  "val": "STM32F072CBT6",
+  "pkg": "LQFP-48",
+  "mpn": "ST STM32F072CBT6",
+  "lcsc": "C81720",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "MCU"
+ },
+ "LED1": {
+  "val": "Green 0805",
+  "pkg": "0805",
+  "mpn": "Hubei KENTO KT-0805G",
+  "lcsc": "C2297",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "LED"
+ },
+ "LED2": {
+  "val": "Green 0805",
+  "pkg": "0805",
+  "mpn": "Hubei KENTO KT-0805G",
+  "lcsc": "C2297",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "LED"
+ },
+ "SW1": {
+  "val": "Tactile 5.1×5.1",
+  "pkg": "SMD 5.1×5.1",
+  "mpn": "XKB TS-1187A-B-A-B",
+  "lcsc": "C318884",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "MCU"
+ },
+ "SW2": {
+  "val": "Tactile 5.1×5.1",
+  "pkg": "SMD 5.1×5.1",
+  "mpn": "XKB TS-1187A-B-A-B",
+  "lcsc": "C318884",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "MCU"
+ },
+ "R4": {
+  "val": "1 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F1001T5E",
+  "lcsc": "C17513",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "R5": {
+  "val": "1 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F1001T5E",
+  "lcsc": "C17513",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C2": {
+  "val": "4.7 µF 25 V",
+  "pkg": "0805 X5R",
+  "mpn": "Samsung CL21A475KAQNNNE",
+  "lcsc": "C1779",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C12": {
+  "val": "4.7 µF 25 V",
+  "pkg": "0805 X5R",
+  "mpn": "Samsung CL21A475KAQNNNE",
+  "lcsc": "C1779",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C7": {
+  "val": "10 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "Samsung CL21B103KBANNNC",
+  "lcsc": "C1710",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C8": {
+  "val": "1 µF 25 V",
+  "pkg": "0805 X7R",
+  "mpn": "Samsung CL21B105KAFNNNE",
+  "lcsc": "C116352",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "D1": {
+  "val": "B5819W",
+  "pkg": "SOD-123",
+  "mpn": "JSCJ B5819W SL",
+  "lcsc": "C8598",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Outputs"
+ },
+ "D2": {
+  "val": "B5819W",
+  "pkg": "SOD-123",
+  "mpn": "JSCJ B5819W SL",
+  "lcsc": "C8598",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Outputs"
+ },
+ "R3": {
+  "val": "10 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F1002T5E",
+  "lcsc": "C17414",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "R8": {
+  "val": "10 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F1002T5E",
+  "lcsc": "C17414",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "R9": {
+  "val": "10 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F1002T5E",
+  "lcsc": "C17414",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C1": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C3": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C4": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C5": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C6": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C9": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C13": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C14": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C15": {
+  "val": "100 nF 50 V",
+  "pkg": "0805 X7R",
+  "mpn": "YAGEO CC0805KRX7R9BB104",
+  "lcsc": "C49678",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "J2": {
+  "val": "USB-C 16P",
+  "pkg": "SMD right angle",
+  "mpn": "Korean Hroparts TYPE-C-31-M-12",
+  "lcsc": "C165948",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "USB"
+ },
+ "U4": {
+  "val": "USBLC6-2SC6",
+  "pkg": "SOT-23-6",
+  "mpn": "ST USBLC6-2SC6",
+  "lcsc": "C7519",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "USB"
+ },
+ "R6": {
+  "val": "5.1 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F5101T5E",
+  "lcsc": "C27834",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "USB"
+ },
+ "R7": {
+  "val": "5.1 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F5101T5E",
+  "lcsc": "C27834",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "USB"
+ },
+ "J4": {
+  "val": "Pads only",
+  "pkg": "-",
+  "mpn": "",
+  "lcsc": "",
+  "dnp": false,
+  "opt": false,
+  "mt": "x",
+  "g": "IO"
+ },
+ "R1": {
+  "val": "100 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F1003T5E",
+  "lcsc": "C149504",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "U2": {
+  "val": "LSM6DSO32TR",
+  "pkg": "LGA-14 2.5x3",
+  "mpn": "ST LSM6DSO32TR",
+  "lcsc": "C1864162",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Sensors"
+ },
+ "U3": {
+  "val": "MS5611-01BA03",
+  "pkg": "LGA-8 3x5",
+  "mpn": "TE MS5611-01BA03",
+  "lcsc": "C37148",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Sensors"
+ },
+ "Y1": {
+  "val": "8 MHz 20 pF",
+  "pkg": "SMD 5032-2P",
+  "mpn": "YXC X50328MSB2GI",
+  "lcsc": "C115962",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "MCU"
+ },
+ "C10": {
+  "val": "33 pF 50 V",
+  "pkg": "0805 C0G",
+  "mpn": "YAGEO CC0805FRNPO9BN330",
+  "lcsc": "C541516",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "C11": {
+  "val": "33 pF 50 V",
+  "pkg": "0805 C0G",
+  "mpn": "YAGEO CC0805FRNPO9BN330",
+  "lcsc": "C541516",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "R2": {
+  "val": "22 kΩ",
+  "pkg": "0805 1%",
+  "mpn": "UNI-ROYAL 0805W8F2202T5E",
+  "lcsc": "C17560",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Passives"
+ },
+ "F1": {
+  "val": "1 A 125 V",
+  "pkg": "Nano2",
+  "mpn": "Littelfuse 0451001.MRL",
+  "lcsc": "C3099",
+  "dnp": false,
+  "opt": false,
+  "mt": "s",
+  "g": "Power"
+ }
+}

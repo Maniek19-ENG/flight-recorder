@@ -1,0 +1,5 @@
+Comment,Designator,How,LCSC Part #,Manufacturer Part,Qty,Note
+390 DNP,"R51,R52",not fitted (DNP),C17655,UNI-ROYAL 0805W8F3900T5E,2,DNP (not fitted)
+Plug 3.81 mm 3P (for J10),P_J10,"loose, not soldered",C440859,Cixi Kefa KF2EDGK-3.81-3P,1,Mates KF2EDGR-3.81-3P
+Plug 3.81 mm 3P (for J11),P_J11,"loose, not soldered",C440859,Cixi Kefa KF2EDGK-3.81-3P,1,Mates KF2EDGR-3.81-3P
+Plug 3.81 mm 2P (for J1),P_J1,"loose, not soldered",C440858,Cixi Kefa KF2EDGK-3.81-2P,1,Mates KF2EDGR-3.81-2P
