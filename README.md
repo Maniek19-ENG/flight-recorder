@@ -1,5 +1,7 @@
 # FR-1 flight recorder
 
+[![tests](https://github.com/Maniek19-ENG/flight-recorder/actions/workflows/ci.yml/badge.svg)](https://github.com/Maniek19-ENG/flight-recorder/actions/workflows/ci.yml)
+
 A black box for model rockets: a 100 × 50 mm STM32 board that logs motion, height and temperature 208 times a second, and reports live over CAN and RS-485.
 
 ![FR-1 board, KiCad render](docs/images/board_iso.png)
